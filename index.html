@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Restaurant Booking - Dark Mode</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Restaurant Booking</h1>
+
+  <!-- Booking Form -->
+  <div class="form">
+    <input type="text" id="name" placeholder="Full name">
+    <input type="date" id="date">
+    <input type="time" id="time">
+    <input type="number" id="people" placeholder="Number of people">
+    <button id="bookBtn">Book Table</button>
+    <p id="error"></p>
+  </div>
+
+  <!-- Booking List -->
+  <h2>Bookings</h2>
+  <ul id="bookingList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
